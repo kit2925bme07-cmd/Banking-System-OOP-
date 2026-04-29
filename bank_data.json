@@ -1,0 +1,25 @@
+{
+  "customers": {
+    "a.c.j.8.3.2.8.1@gmail.com": {
+      "customer_id": "CUST8F4B1B",
+      "name": "A R J U N C.J",
+      "email": "a.c.j.8.3.2.8.1@gmail.com",
+      "password_hash": "6b66db64dfd6e22ec814f213bd15ad414233e20b58d7344d7550b3f221216525",
+      "phone": "9500383281",
+      "accounts": [
+        "ACCB5CB7B5A"
+      ],
+      "created_at": "2026-04-29T20:40:17.491897"
+    }
+  },
+  "accounts": {
+    "ACCB5CB7B5A": {
+      "account_number": "ACCB5CB7B5A",
+      "owner_name": "A R J U N C.J",
+      "account_type": "savings",
+      "balance": 0.0,
+      "transactions": [],
+      "created_at": "2026-04-29T20:40:17.492563"
+    }
+  }
+}
